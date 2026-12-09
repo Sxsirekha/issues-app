@@ -1,0 +1,6 @@
+[
+  "test_main.py::test_blank_title_rejected",
+  "test_main.py::test_create_issue",
+  "test_main.py::test_filter_by_status",
+  "test_main.py::test_missing_id_returns_404"
+]
